@@ -1,6 +1,4 @@
 # Environment and secrets
-.env
-.env.*
 !.env.example
 !.env.*.example
 
@@ -37,9 +35,13 @@ pnpm-debug.log*
 
 # Project-local generated state
 backend/.exports.json
+backend/working_history/
 
 # OS and editor files
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
